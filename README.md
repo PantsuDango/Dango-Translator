@@ -7,7 +7,7 @@
 <p align="center">游戏与漫画的生肉翻译软件 · OCR 实时翻译 · HOOK 游戏翻译 · 实时语音翻译 · 漫画一键嵌字</p>
 
 <p align="center">
-  <a href="https://translator.dango.cloud"><img src="https://img.shields.io/badge/%E7%AB%8B%E5%8D%B3%E4%B8%8B%E8%BD%BD-v7.1.0-ff69b4?style=for-the-badge" alt="立即下载"></a>
+  <a href="https://translator.dango.cloud"><img src="https://img.shields.io/badge/%E7%AB%8B%E5%8D%B3%E4%B8%8B%E8%BD%BD-v7.2.0-ff69b4?style=for-the-badge" alt="立即下载"></a>
 </p>
 
 <p align="center">
@@ -33,13 +33,13 @@
 
 ## 下载
 
-当前版本：**v7.1.0**（2026/11/24）
+当前版本：**v7.2.0**（2026/12/10）
 
 | 渠道 | 地址                                                                                                                  |
 | --- |---------------------------------------------------------------------------------------------------------------------|
 | 官网 | [translator.dango.cloud](https://translator.dango.cloud)                                                            |
 | 夸克网盘 | [点击下载](https://pan.quark.cn/s/eb5663a0edf2)                                                                         |
-| GitHub Releases | [v7.1.0](https://github.com/PantsuDango/Dango-Translator/releases)                                                  |
+| GitHub Releases | [v7.2.0](https://github.com/PantsuDango/Dango-Translator/releases)                                                  |
 | 交流群文件 | [6 群 434137389](https://github.com/PantsuDango/ImageHub/blob/master/DangoTranslate/public/qrcode_1759602480385.jpg) |
 
 已安装旧版本的用户，打开软件后会自动提示更新。
@@ -87,7 +87,7 @@ HOOK 翻译从 7.0.0 版本开始上线，适用于 PC 端的 Galgame 和 RPG �
 </table>
 
 <details>
-<summary><b>HOOK 引擎适配列表（50 项，点击展开）</b></summary>
+<summary><b>HOOK 引擎适配列表（57 项，点击展开）</b></summary>
 <br>
 
 <table>
@@ -103,7 +103,9 @@ HOOK 翻译从 7.0.0 版本开始上线，适用于 PC 端的 Galgame 和 RPG �
   <tr><td>constructor SSF</td><td>Escu:de / ACP</td><td>MADOKA GSX</td><td>Aigis ggDP</td></tr>
   <tr><td>MED</td><td>BXSQ raylib</td><td>Nitroplus Diesel</td><td>Acquire Totomono</td></tr>
   <tr><td>Godot</td><td>GameMaker</td><td>Unity ScenarioScript</td><td>NekoSDK 4th</td></tr>
-  <tr><td colspan="2">Unity DialogueManager</td><td colspan="2">Flutter Windows</td></tr>
+  <tr><td>Unity DialogueManager</td><td>Flutter Windows</td><td>Will ARCG</td><td>KISS KAG</td></tr>
+  <tr><td>Unity Localization</td><td>AliceSoft System3.6</td><td>Seraphim</td><td>TinkleBell Flash</td></tr>
+  <tr><td colspan="4">BISHOP BSXScript</td></tr>
 </table>
 
 </details>
@@ -180,32 +182,27 @@ HOOK 组件及其使用到的相关第三方组件源码已开源：[DangoTransl
 
 ## 更新日志
 
-### v7.1.0（2026/11/24）
+### v7.2.0（2026/12/10）
 
 **实时翻译**
 
-- 新增实时语音翻译模式, 支持实时翻译系统播放的声音, 可单独监听指定游戏或应用
-- 新增 Godot、GameMaker、Unity ScenarioScript、NekoSDK 4th、Unity DialogueManager、Flutter Windows 引擎适配
-- 优化 Ren’Py、KiriKiri、BGI、RPG Maker MV、TyranoScript、PJADV、Utage 引擎适配
-- 全量翻译进度改为在同一行更新, 修复下载云译文后列表和完成数量不刷新的问题
-- OCR 文本合并默认改为智能合并
-- 贴图覆盖默认开启字号自适应和鼠标穿透, 修复旧译文残留和画面不刷新的问题
+- HOOK模式新增团子启动器，导入游戏后默认自动生成在游戏目录下，后续无需提前启动翻译器，双击启动器即可一键注入游戏
+- 新增 Will ARCG、KISS KAG、Unity Localization、AliceSoft System3.6、Seraphim、TinkleBell Flash、BISHOP BSXScript 引擎适配
+- 优化 Artemis、YU-RIS、Unity Mono、DxLib Compiled Dialogue、Ren’Py 引擎适配
+- 优化全量翻译缓存校验，减少复制、解压游戏后因文件修改时间变化而重复解析的情况
+- 修复实时翻译闪退隐患，登录界面误显示 OCR 范围框的问题
 
 **漫画翻译**
 
-- 发布了团子漫画翻译浏览器插件，支持直接在浏览器上对漫画批量翻译
-- 新增"在浏览器插件使用漫画翻译"入口
-- 优化自动字号, 译文放不下时可选择缩小文字, 或保留字号并自动扩大文本框
-- 优化文本框尺寸调整, 修复拖动一侧时其他边偏移的问题
-- 原文编辑框新增分行开关, 支持保留原文换行或合并显示
-- 样式模板支持重命名, 局部样式支持 Ctrl+/ 快速应用
-- 统一右键菜单样式并汉化
-- 优化大图识别和擦除, 减少处理失败和选区错位
-- 修复异常超长译文可能导致渲染卡住的问题
+- 完全优化重构漫画翻译界面，使其更合理美观
+- 文字轮廓和阴影新增「效果位置」设置，支持外侧、居中和内侧
+- 修复拖动样式模板时可能闪退，以及团子翻译源返回行数不匹配导致翻译失败的问题
 
 **全局**
 
-- 优化登录、注册和找回密码界面
+- 完全优化重构设置页等各种界面，使其更合理美观
+- 修复已知问题，优化体验
+
 
 历史版本的更新内容请查看 [完整更新日志](https://dango-docs.ap-sh.starivercs.cn/guide/change_log.html)。
 
